@@ -25,6 +25,10 @@
 
 ### AI Interview Platform
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=58A6FF&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=AI%3A%20Tell%20me%20about%20your%20project.;Candidate%20is%20speaking...;Whisper%3A%20speech%20to%20text;Analyzing%20emotion...;Structured%20feedback%20ready" alt="Illustration: AI: Tell me about your project. - Candidate is speaking... - Whisper: speech to text - Analyzing emotion... - Structured feedback ready"/>
+</p>
+
 An AI-powered interview platform designed to simulate real interview experiences, analyze candidate responses, and provide structured feedback.
 
 - AI-powered interview practice with resume-based interview preparation
@@ -35,6 +39,10 @@ An AI-powered interview platform designed to simulate real interview experiences
 
 ### JUET Insider
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=3FB950&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=Q%3A%20Hostel%20fees%20kitni%20hai%3F;Searching%3A%20BM25%20%2B%20BGE%20%2B%20ChromaDB;Reranking%20retrieved%20chunks...;Answer%20generated%20from%20JUET%20documents" alt="Illustration: Q: Hostel fees kitni hai? - Searching: BM25 + BGE + ChromaDB - Reranking retrieved chunks... - Answer generated from JUET documents"/>
+</p>
+
 AI-powered campus information platform built for JUET, using Retrieval-Augmented Generation (RAG) to help students access university information through natural-language queries.
 
 - LangGraph-powered RAG pipeline with hybrid retrieval (BM25 + BGE embeddings)
@@ -44,6 +52,10 @@ AI-powered campus information platform built for JUET, using Retrieval-Augmented
 **Repo:** [https://github.com/aman-pathak1/JUET-Insider](https://github.com/aman-pathak1/JUET-Insider)
 
 ### MiniGPT
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=A371F7&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=The%20model;The%20model%20predicts;The%20model%20predicts%20the;The%20model%20predicts%20the%20next;The%20model%20predicts%20the%20next%20token" alt="Illustration: The model - The model predicts - The model predicts the - The model predicts the next - The model predicts the next token"/>
+</p>
 
 A GPT-2-inspired decoder-only Transformer built from scratch using PyTorch to understand how modern GPT-style language models work.
 
