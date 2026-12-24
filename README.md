@@ -17,7 +17,7 @@
 - Completed a Data Science internship @ Zidio Development Pvt. Ltd. — built **RetailPulse**, a retail analytics pipeline (RFM + K-Means segmentation, Prophet/LSTM demand forecasting)
 - Currently learning **Agentic AI**, exploring LangChain, LangGraph, and RAG systems
 - 500+ problems solved on LeetCode (C++)
-- Reach me: [**0aamanpathak@gmail.com**](mailto:0aamanpathak@gmail.com)
+- Reach me: [**aman.pathak1875@gmail.com**](mailto:0aamanpathak@gmail.com)
 
 ---
 
