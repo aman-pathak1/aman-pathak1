@@ -70,9 +70,28 @@ A GPT-2-inspired decoder-only Transformer built from scratch using PyTorch to un
 ## Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,nextjs,tailwind" alt="C, C++, Python, JavaScript, TypeScript, HTML5, CSS3, React, Next.js, Tailwind"/>
+  <img src="https://skillicons.dev/icons?i=c" width="48" alt="C" title="C"/>
+  <img src="https://skillicons.dev/icons?i=cpp" width="48" alt="C++" title="C++"/>
+  <img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" title="Python"/>
+  <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" title="HTML5"/>
+  <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" title="CSS3"/>
+  <img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" title="Next.js"/>
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" title="Tailwind CSS"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,pytorch,sklearn,opencv,mysql,postgres,docker,git,github" alt="FastAPI, Node.js, Express, PyTorch, Scikit-learn, OpenCV, MySQL, PostgreSQL, Docker, Git, GitHub"/>
+  <img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI" title="FastAPI"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js"/>
+  <img src="https://skillicons.dev/icons?i=express" width="48" alt="Express" title="Express"/>
+  <img src="https://skillicons.dev/icons?i=pytorch" width="48" alt="PyTorch" title="PyTorch"/>
+  <img src="https://skillicons.dev/icons?i=sklearn" width="48" alt="Scikit-learn" title="Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=opencv" width="48" alt="OpenCV" title="OpenCV"/>
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" title="PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker"/>
+  <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" title="GitHub"/>
 </p>
 
 ---
