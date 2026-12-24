@@ -25,13 +25,9 @@
 
 ### AI Interview Platform
 
-<<<<<<< HEAD
-<img align="right" width="380" src="./assets/interview.svg" alt="Animated illustration of the interview flow"/>
-=======
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=58A6FF&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=AI%3A%20Tell%20me%20about%20your%20project.;Candidate%20is%20speaking...;Whisper%3A%20speech%20to%20text;Analyzing%20emotion...;Structured%20feedback%20ready" alt="Illustration: AI: Tell me about your project. - Candidate is speaking... - Whisper: speech to text - Analyzing emotion... - Structured feedback ready"/>
 </p>
->>>>>>> bd2841cef9cfedbaa61b73af121c886c06976398
 
 An AI-powered interview platform designed to simulate real interview experiences, analyze candidate responses, and provide structured feedback.
 
@@ -41,19 +37,11 @@ An AI-powered interview platform designed to simulate real interview experiences
 
 **Repo:** [https://github.com/aman-pathak1/AI-Interview-Platform](https://github.com/aman-pathak1/AI-Interview-Platform)
 
-<<<<<<< HEAD
-<br clear="right"/>
-
-### JUET Insider
-
-<img align="right" width="380" src="./assets/juet.svg" alt="Animated illustration of the RAG pipeline"/>
-=======
 ### JUET Insider
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=3FB950&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=Q%3A%20Hostel%20fees%20kitni%20hai%3F;Searching%3A%20BM25%20%2B%20BGE%20%2B%20ChromaDB;Reranking%20retrieved%20chunks...;Answer%20generated%20from%20JUET%20documents" alt="Illustration: Q: Hostel fees kitni hai? - Searching: BM25 + BGE + ChromaDB - Reranking retrieved chunks... - Answer generated from JUET documents"/>
 </p>
->>>>>>> bd2841cef9cfedbaa61b73af121c886c06976398
 
 AI-powered campus information platform built for JUET, using Retrieval-Augmented Generation (RAG) to help students access university information through natural-language queries.
 
@@ -63,19 +51,11 @@ AI-powered campus information platform built for JUET, using Retrieval-Augmented
 
 **Repo:** [https://github.com/aman-pathak1/JUET-Insider](https://github.com/aman-pathak1/JUET-Insider)
 
-<<<<<<< HEAD
-<br clear="right"/>
-
-### MiniGPT
-
-<img align="right" width="380" src="./assets/minigpt.svg" alt="Animated illustration of token generation"/>
-=======
 ### MiniGPT
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=700&color=A371F7&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=The%20model;The%20model%20predicts;The%20model%20predicts%20the;The%20model%20predicts%20the%20next;The%20model%20predicts%20the%20next%20token" alt="Illustration: The model - The model predicts - The model predicts the - The model predicts the next - The model predicts the next token"/>
 </p>
->>>>>>> bd2841cef9cfedbaa61b73af121c886c06976398
 
 A GPT-2-inspired decoder-only Transformer built from scratch using PyTorch to understand how modern GPT-style language models work.
 
@@ -85,11 +65,6 @@ A GPT-2-inspired decoder-only Transformer built from scratch using PyTorch to un
 
 **Repo:** [https://github.com/aman-pathak1/MiniGPT](https://github.com/aman-pathak1/MiniGPT)
 
-<<<<<<< HEAD
-<br clear="right"/>
-
-=======
->>>>>>> bd2841cef9cfedbaa61b73af121c886c06976398
 ---
 
 ## Languages & Tools
