@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%2C%20I'm%20Aman%20Pathak&fontSize=45&animation=fadeIn&fontAlignY=38" width="100%" alt="Hi, I'm Aman Pathak"/>
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Aman Pathak"/>
 </p>
 
 <p align="center">
@@ -121,5 +121,5 @@ A GPT-2-inspired decoder-only Transformer built from scratch using PyTorch to un
 [**0aamanpathak@gmail.com**](mailto:0aamanpathak@gmail.com)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer wave"/>
+  <img src="./assets/footer.svg" width="100%" alt="Footer wave"/>
 </p>
