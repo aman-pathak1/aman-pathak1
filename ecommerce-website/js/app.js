@@ -1,12 +1,66 @@
 // Shopping Cart
 let cart = [];
 
+// Helper function for fallback image URL
+// Note: Used in onerror handlers within template strings below
+function getFallbackImageUrl(productName) {
+    return `https://via.placeholder.com/500x300?text=${encodeURIComponent(productName)}`;
+}
+
 // Initialize the app
 document.addEventListener('DOMContentLoaded', function() {
     loadProducts();
     setupEventListeners();
     loadCartFromStorage();
+    initAnimations();
 });
+
+// Initialize GSAP animations
+function initAnimations() {
+    // Register ScrollTrigger plugin
+    if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Animate hero section
+        gsap.from('.hero-content h1', {
+            duration: 1,
+            y: 50,
+            opacity: 0,
+            ease: 'power3.out'
+        });
+
+        gsap.from('.hero-content p', {
+            duration: 1,
+            y: 30,
+            opacity: 0,
+            delay: 0.3,
+            ease: 'power3.out'
+        });
+
+        gsap.from('.hero-content .btn-primary', {
+            duration: 1,
+            scale: 0,
+            opacity: 0,
+            delay: 0.6,
+            ease: 'back.out(1.7)'
+        });
+
+        // Animate sections on scroll
+        gsap.utils.toArray('.categories, .products-section, .about-section, .contact-section').forEach(section => {
+            gsap.from(section.querySelector('h2'), {
+                scrollTrigger: {
+                    trigger: section,
+                    start: 'top 80%',
+                    toggleActions: 'play none none none'
+                },
+                duration: 0.8,
+                y: 50,
+                opacity: 0,
+                ease: 'power2.out'
+            });
+        });
+    }
+}
 
 // Load products into the grid
 function loadProducts(filter = 'all') {
@@ -18,7 +72,7 @@ function loadProducts(filter = 'all') {
     productsGrid.innerHTML = filteredProducts.map(product => `
         <div class="product-card" data-id="${product.id}">
             <div class="product-image">
-                <i class="fas ${product.icon}"></i>
+                <img src="${product.image}" alt="${product.name}" loading="lazy" onerror="this.src='https://via.placeholder.com/500x300?text=${encodeURIComponent(product.name)}'">
             </div>
             <div class="product-info">
                 <div class="product-category">${product.category}</div>
@@ -173,7 +227,7 @@ function filterProductsBySearch(searchTerm) {
     productsGrid.innerHTML = filteredProducts.map(product => `
         <div class="product-card" data-id="${product.id}">
             <div class="product-image">
-                <i class="fas ${product.icon}"></i>
+                <img src="${product.image}" alt="${product.name}" loading="lazy" onerror="this.src='https://via.placeholder.com/500x300?text=${encodeURIComponent(product.name)}'">
             </div>
             <div class="product-info">
                 <div class="product-category">${product.category}</div>
@@ -210,7 +264,7 @@ function showProductDetail(productId) {
     const productDetail = document.getElementById('productDetail');
     productDetail.innerHTML = `
         <div class="product-detail-image">
-            <i class="fas ${product.icon}"></i>
+            <img src="${product.image}" alt="${product.name}" onerror="this.src='https://via.placeholder.com/500x300?text=${encodeURIComponent(product.name)}'">
         </div>
         <div class="product-detail-info">
             <div class="product-detail-category">${product.category}</div>
@@ -256,8 +310,13 @@ function addToCart(productId) {
 // Update cart display
 function updateCart() {
     const cartCount = document.getElementById('cartCount');
+    const cartIcon = document.getElementById('cartIcon');
     const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
     cartCount.textContent = totalItems;
+    
+    // Add pulse animation
+    cartIcon.classList.add('pulse');
+    setTimeout(() => cartIcon.classList.remove('pulse'), 300);
 }
 
 // Render cart items
@@ -279,7 +338,7 @@ function renderCart() {
     cartItems.innerHTML = cart.map(item => `
         <div class="cart-item">
             <div class="cart-item-image">
-                <i class="fas ${item.icon}"></i>
+                <img src="${item.image}" alt="${item.name}" onerror="this.src='https://via.placeholder.com/80?text=Product'">
             </div>
             <div class="cart-item-info">
                 <div class="cart-item-name">${item.name}</div>
@@ -372,3 +431,127 @@ function showNotification(message) {
         setTimeout(() => notification.remove(), 300);
     }, 2000);
 }
+
+// ===== AUTHENTICATION FUNCTIONS =====
+
+// Update user actions UI
+function updateUserActionsUI() {
+    const userActionsEl = document.getElementById('userActions');
+    
+    if (typeof API !== 'undefined' && API.auth.isAuthenticated()) {
+        const user = API.getCurrentUser();
+        userActionsEl.innerHTML = `
+            <span class="user-greeting">Hello, ${user.name}!</span>
+            <button class="btn-auth btn-logout" onclick="handleLogout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        `;
+    } else {
+        userActionsEl.innerHTML = `
+            <button class="btn-auth" onclick="openLoginModal()">
+                <i class="fas fa-sign-in-alt"></i> Login
+            </button>
+            <button class="btn-auth" onclick="openSignupModal()">
+                <i class="fas fa-user-plus"></i> Sign Up
+            </button>
+        `;
+    }
+}
+
+// Modal functions
+function openLoginModal() {
+    document.getElementById('loginModal').classList.add('active');
+}
+
+function closeLoginModal() {
+    document.getElementById('loginModal').classList.remove('active');
+}
+
+function openSignupModal() {
+    document.getElementById('signupModal').classList.add('active');
+}
+
+function closeSignupModal() {
+    document.getElementById('signupModal').classList.remove('active');
+}
+
+function switchToSignup() {
+    closeLoginModal();
+    openSignupModal();
+}
+
+function switchToLogin() {
+    closeSignupModal();
+    openLoginModal();
+}
+
+// Logout handler
+function handleLogout() {
+    if (typeof API !== 'undefined') {
+        API.auth.logout();
+        showNotification('Logged out successfully');
+        updateUserActionsUI();
+        cart = [];
+        updateCart();
+        renderCart();
+    }
+}
+
+// Setup auth forms
+function setupAuthForms() {
+    // Login form
+    const loginForm = document.getElementById('loginForm');
+    if (loginForm) {
+        loginForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            try {
+                await API.auth.login(email, password);
+                showNotification('Login successful!');
+                closeLoginModal();
+                updateUserActionsUI();
+                loginForm.reset();
+            } catch (error) {
+                showNotification('Login failed: ' + error.message);
+            }
+        });
+    }
+
+    // Signup form
+    const signupForm = document.getElementById('signupForm');
+    if (signupForm) {
+        signupForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('signupName').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+            
+            if (password.length < 6) {
+                showNotification('Password must be at least 6 characters');
+                return;
+            }
+            
+            try {
+                await API.auth.register(email, password, name);
+                showNotification('Account created successfully!');
+                closeSignupModal();
+                updateUserActionsUI();
+                signupForm.reset();
+            } catch (error) {
+                showNotification('Signup failed: ' + error.message);
+            }
+        });
+    }
+}
+
+// Initialize auth on page load
+window.addEventListener('DOMContentLoaded', function() {
+    if (typeof API !== 'undefined') {
+        updateUserActionsUI();
+        setupAuthForms();
+    }
+});
